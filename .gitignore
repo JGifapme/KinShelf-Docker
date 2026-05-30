@@ -1,0 +1,6 @@
+# Variables d'environnement
+.env
+ 
+# Repos applicatifs — clonés séparément
+back/
+front/
