@@ -2,6 +2,14 @@
 
 Ce repo contient la configuration Docker pour faire tourner l'application KinShelf en local ou en production.
 
+## Repositories
+
+| Partie | Repository |
+|---|---|
+| Docker | [kinshelf-back](https://github.com/JGifapme/KinShelf-Docker) |
+| 🖥️ Back-end | [kinshelf-back](https://github.com/JGifapme/KinShelf) |
+| 🎨 Front-end | [kinshelf-front](https://github.com/JGifapme/KinShelf-Front) |
+
 ## Prérequis
 
 - [Docker Desktop](https://www.docker.com/products/docker-desktop) installé et lancé
@@ -25,14 +33,14 @@ kinshelf-docker/
 
 ## Installation
 
-### 1. Cloner ce repo et les deux repos applicatifs
+### 1. Cloner ce repo et les deux autres (front et back) dans les sous-dossiers
 
 ```bash
-git clone <url-kinshelf-docker>
+git clone https://github.com/JGifapme/KinShelf-Docker
 cd kinshelf-docker
 
-git clone <url-kinshelf-back> back
-git clone <url-kinshelf-front> front
+git clone https://github.com/JGifapme/KinShelf back
+git clone https://github.com/JGifapme/KinShelf-Front front
 ```
 
 ### 2. Configurer les variables d'environnement
